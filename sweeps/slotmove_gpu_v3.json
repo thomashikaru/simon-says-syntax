@@ -1,0 +1,9 @@
+{
+  "name": "slotmove_gpu_v3",
+  "benchmark": "benchmarks/xefteri301.v3.jsonl",
+  "base": {
+    "method": "gcd",
+    "prompt_mode": "neutral"
+  },
+  "_note": "Locally constrained baseline (gcd) on xefteri301.v3."
+}

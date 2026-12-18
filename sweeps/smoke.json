@@ -1,0 +1,15 @@
+{
+  "name": "smoke",
+  "benchmark": "benchmarks/depgen20.jsonl",
+  "items": {"limit": 2},
+  "base": {
+    "model": "gpt2",
+    "particles": 4,
+    "best_of": 2,
+    "max_tokens": 40,
+    "skeleton_source": "reparse"
+  },
+  "grid": {
+    "method": ["full", "gcd", "is", "smc", "prompt_only"]
+  }
+}

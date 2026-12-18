@@ -1,0 +1,15 @@
+{
+  "name": "particles_v3",
+  "benchmark": "benchmarks/xefteri301.v3.jsonl",
+  "base": {
+    "prompt_mode": "neutral",
+    "model": "unsloth/Llama-3.2-1B"
+  },
+  "configs": [
+    {"particles": 6, "best_of": 1},
+    {"particles": 6, "best_of": 1, "subst_classes": false},
+    {"particles": 32, "best_of": 1},
+    {"particles": 6, "best_of": 6}
+  ],
+  "_note": "Particle-budget ablation on the recased benchmark (xefteri301.v3), Llama-3.2-1B, current recipe. Xefteri et al. use N=6 particles and one run, so 6x1 (lenient + strict) is the budget-matched comparison. 32x1 and 6x6 lenient complete the 2x2 grid with the existing 32x6 cell (slotmove_v3), separating the particle count from the number of pooled runs. Resampling threshold, resample-move and the re-parse check are unchanged."
+}

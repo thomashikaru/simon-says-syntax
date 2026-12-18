@@ -1,0 +1,17 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Local experiment outputs
+results_pub/
+outputs/
+*.csv
+
+# OS / editor artifacts
+.DS_Store
+.vscode/
+.idea/

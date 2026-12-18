@@ -1,0 +1,20 @@
+{"id": "dg_00_technology", "reference": "The cat sat on the mat.", "gold_tree": null, "leaf_words": null, "topic": "technology", "source": "depgen20", "meta": {"index": 0}}
+{"id": "dg_01_food", "reference": "If I had a million dollars, I would buy a big house.", "gold_tree": null, "leaf_words": null, "topic": "food", "source": "depgen20", "meta": {"index": 1}}
+{"id": "dg_02_science", "reference": "A group of birds flew over the tree.", "gold_tree": null, "leaf_words": null, "topic": "science", "source": "depgen20", "meta": {"index": 2}}
+{"id": "dg_03_sports", "reference": "At the library, many students were reading books.", "gold_tree": null, "leaf_words": null, "topic": "sports", "source": "depgen20", "meta": {"index": 3}}
+{"id": "dg_04_music", "reference": "Japanese food is very tasty.", "gold_tree": null, "leaf_words": null, "topic": "music", "source": "depgen20", "meta": {"index": 4}}
+{"id": "dg_05_travel", "reference": "Please do not leave the milk on the counter.", "gold_tree": null, "leaf_words": null, "topic": "travel", "source": "depgen20", "meta": {"index": 5}}
+{"id": "dg_06_art", "reference": "The keys that lay on the table were taken by the cleaner.", "gold_tree": null, "leaf_words": null, "topic": "art", "source": "depgen20", "meta": {"index": 6}}
+{"id": "dg_07_nature", "reference": "Walking through the market, she saw the vendors calling out.", "gold_tree": null, "leaf_words": null, "topic": "nature", "source": "depgen20", "meta": {"index": 7}}
+{"id": "dg_08_health", "reference": "The report has been read by the manager before the meeting.", "gold_tree": null, "leaf_words": null, "topic": "health", "source": "depgen20", "meta": {"index": 8}}
+{"id": "dg_09_education", "reference": "What the mechanic said confused everyone in the garage.", "gold_tree": null, "leaf_words": null, "topic": "education", "source": "depgen20", "meta": {"index": 9}}
+{"id": "dg_10_weather", "reference": "After the game ended, the fans spilled onto the street.", "gold_tree": null, "leaf_words": null, "topic": "weather", "source": "depgen20", "meta": {"index": 10}}
+{"id": "dg_11_animals", "reference": "The car that blocked the driveway was towed at dawn.", "gold_tree": null, "leaf_words": null, "topic": "animals", "source": "depgen20", "meta": {"index": 11}}
+{"id": "dg_12_books", "reference": "She gave the package to her cousin before catching the train.", "gold_tree": null, "leaf_words": null, "topic": "books", "source": "depgen20", "meta": {"index": 12}}
+{"id": "dg_13_history", "reference": "In 1995, the factory opened its first branch in Canada.", "gold_tree": null, "leaf_words": null, "topic": "history", "source": "depgen20", "meta": {"index": 13}}
+{"id": "dg_14_fashion", "reference": "Wearing a hard hat, he stepped onto the construction site.", "gold_tree": null, "leaf_words": null, "topic": "fashion", "source": "depgen20", "meta": {"index": 14}}
+{"id": "dg_15_cooking", "reference": "The letter was written by my aunt who lives in Boston.", "gold_tree": null, "leaf_words": null, "topic": "cooking", "source": "depgen20", "meta": {"index": 15}}
+{"id": "dg_16_photography", "reference": "He asked whether we could delay the shipment until Monday.", "gold_tree": null, "leaf_words": null, "topic": "photography", "source": "depgen20", "meta": {"index": 16}}
+{"id": "dg_17_gardening", "reference": "Checking the locks every night gives her peace of mind.", "gold_tree": null, "leaf_words": null, "topic": "gardening", "source": "depgen20", "meta": {"index": 17}}
+{"id": "dg_18_movies", "reference": "Neither the chef nor the waiters were told about the change.", "gold_tree": null, "leaf_words": null, "topic": "movies", "source": "depgen20", "meta": {"index": 18}}
+{"id": "dg_19_politics", "reference": "The toy that the child dropped was picked up by a stranger.", "gold_tree": null, "leaf_words": null, "topic": "politics", "source": "depgen20", "meta": {"index": 19}}

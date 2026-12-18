@@ -1,0 +1,35 @@
+{
+  "name": "ablation_v3",
+  "benchmark": "benchmarks/xefteri301.v3.jsonl",
+  "base": {
+    "model": "unsloth/Llama-3.2-1B",
+    "prompt_mode": "neutral",
+    "particles": 32,
+    "best_of": 6,
+    "subst_classes": true
+  },
+  "configs": [
+    {
+      "method": "prompt_only"
+    },
+    {
+      "method": "full",
+      "ess_threshold": 0.0,
+      "move_sweeps": 0,
+      "benepar_check": false
+    },
+    {
+      "method": "full",
+      "ess_threshold": 0.0,
+      "move_sweeps": 0,
+      "benepar_check": true
+    },
+    {
+      "method": "full",
+      "ess_threshold": 0.25,
+      "move_sweeps": 0,
+      "benepar_check": true
+    }
+  ],
+  "_note": "Component ablations on xefteri301.v3 (Llama-3.2-1B lenient, N=32 x K=6). Rungs: (1) Unconstrained (prompt_only); (2) Locally constrained GCD / IS without re-parse (slot_legality, ess=0, moves=0, benepar_check=False); (3) IS + re-parse; (4) SMC without MH moves. Compare against Full (SMC + MH) from perrun_32x6_v3.json."
+}
